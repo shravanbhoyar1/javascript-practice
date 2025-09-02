@@ -4,8 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        .login-div{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            width: 220px;
+            height: auto;
+            background-color: rgb(189, 179, 179);
+            padding: 10px;
+
+        }
+        .input-box{
+            margin-bottom: 12px;
+            padding: 12px;
+            border-radius: 9px;
+            border: none;
+        }
+        #login-btn{
+            padding: 8px;
+            width: 80px;
+            font-size: 14px;
+            border-radius: 6px;
+        }
+    </style>
 </head>
 <body>
-    
+    <div class="login-div">
+        <input type="email" name="email" id="email" class="input-box">
+        <input type="password" name="password" id="password" class="input-box">
+        <button id="login-btn">Login</button>
+    </div>
 </body>
+<script>
+
+</script>
 </html>
