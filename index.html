@@ -42,7 +42,21 @@
        const emailElement = document.getElementById("email");
        const passwordElement = document.getElementById("password");
 
-       const userLoginDetails = () => {
+      
+
+        const getLoginDetails = ()=>{
+        const getEmail = localStorage.getItem("email");
+        const getPassword = localStorage.getItem("password");
+
+        if(getEmail==="email" && getPassword === "password"){
+
+            console.log("login sucessfully..");
+        }else{
+            console.log("login unsucesssfully")
+        }
+       }
+       getLoginDetails();
+        const userLoginDetails = () => {
         const userEmail =  emailElement.value;
         const userPassword = passwordElement.value;
         localStorage.setItem("email", userEmail);
