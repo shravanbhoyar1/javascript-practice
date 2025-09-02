@@ -35,10 +35,18 @@
     <div class="login-div">
         <input type="email" name="email" id="email" class="input-box">
         <input type="password" name="password" id="password" class="input-box">
-        <button id="login-btn">Login</button>
+        <button id="login-btn" onclick="userLoginDetails()">Login</button>
     </div>
 </body>
 <script>
+       const emailElement = document.getElementById("email");
+       const passwordElement = document.getElementById("password");
 
+       const userLoginDetails = () => {
+        const userEmail =  emailElement.value;
+        const userPassword = passwordElement.value;
+        localStorage.setItem("email", userEmail);
+        localStorage.setItem("password", userPassword);
+       };
 </script>
 </html>
